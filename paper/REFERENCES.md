@@ -1,0 +1,20 @@
+# 参考文献底表（REFERENCES）
+
+核验口径：本表只声明**书目元数据与稳定标识已核**（VERIFIED-METADATA），不表示已逐篇精读全文；正文只引用本表条目。核验来源包括 OpenAlex、arXiv API、Crossref 与图书馆馆藏目录；运行时结果与本地史料另见 E01–E25 与应用附录，不列入外部参考文献。
+
+1. **Wiener, Norbert (1948).** *Cybernetics: Or Control and Communication in the Animal and the Machine.* MIT Press（2019 开放获取重版）. DOI: [10.7551/mitpress/11810.001.0001](https://doi.org/10.7551/mitpress/11810.001.0001). 核验：OpenAlex 书目元数据（VERIFIED-METADATA）。用途：反馈与目的性行为的经典表述（§2.1）。
+2. **Ashby, W. Ross (1956).** *An Introduction to Cybernetics.* Chapman & Hall. DOI: [10.5962/bhl.title.5851](https://doi.org/10.5962/bhl.title.5851). 核验：OpenAlex 书目元数据（VERIFIED-METADATA）。用途：必要多样性与调节（§2.1）。
+3. **Beer, Stafford (1972).** *Brain of the Firm.* Allen Lane. 馆藏记录：[State Library of NSW](https://cdn-collection.sl.nsw.gov.au/record/74VvBO3GxvpZ). 核验：图书馆馆藏目录（VERIFIED-METADATA）。用途：VSM、层级自治与 algedonic 问题谱系（§2.1–§2.2）。
+4. **Conant, Roger C.; Ashby, W. Ross (1970).** Every good regulator of a system must be a model of that system. *International Journal of Systems Science*, 1(2), 89–97. DOI: [10.1080/00207727008920220](https://doi.org/10.1080/00207727008920220). 核验：Crossref（VERIFIED-METADATA）。用途：调节器需要系统模型的理论语言（§2.1）。
+5. **Medina, Eden (2011).** *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile.* MIT Press. DOI: [10.7551/mitpress/8417.001.0001](https://doi.org/10.7551/mitpress/8417.001.0001). 核验：OpenAlex 书目元数据（VERIFIED-METADATA）。用途：Cybersyn 的二手历史机制谱系（§2.2）。
+6. **Peters, Benjamin (2016).** *How Not to Network a Nation: The Uneasy History of the Soviet Internet.* MIT Press. DOI: [10.7551/mitpress/9780262034180.001.0001](https://doi.org/10.7551/mitpress/9780262034180.001.0001). 核验：Crossref（VERIFIED-METADATA）。用途：苏联网络与 OGAS 的历史背景（§2.2）。
+7. **Gerovitch, Slava (2008).** InterNyet: why the Soviet Union did not build a nationwide computer network. *History and Technology*, 24(4), 335–350. DOI: [10.1080/07341510802044736](https://doi.org/10.1080/07341510802044736). 核验：OpenAlex 书目元数据（VERIFIED-METADATA）。用途：OGAS/InterNyet 的制度与基础设施约束（§2.2）。
+8. **Yao, Shunyu; Zhao, Jeffrey; Yu, Dian; et al. (2023).** ReAct: Synergizing Reasoning and Acting in Language Models. *ICLR 2023*. arXiv:[2210.03629](https://arxiv.org/abs/2210.03629). 核验：arXiv API（VERIFIED-METADATA）。用途：推理—动作交替的当代对照（§1、§2.3）。
+9. **Shinn, Noah; Cassano, Federico; Berman, Edward; et al. (2023).** Reflexion: Language Agents with Verbal Reinforcement Learning. *NeurIPS 2023*. arXiv:[2303.11366](https://arxiv.org/abs/2303.11366). 核验：arXiv API（VERIFIED-METADATA）。用途：自然语言反馈与自我修正的对照（§1、§2.3）。
+10. **Schick, Timo; Dwivedi-Yu, Jane; Dessì, Roberto; et al. (2023).** Toolformer: Language Models Can Teach Themselves to Use Tools. *NeurIPS 2023*. arXiv:[2302.04761](https://arxiv.org/abs/2302.04761). 核验：arXiv API（VERIFIED-METADATA）。用途：工具调用与外部行动（§1、§2.3）。
+11. **Wang, Lei; Ma, Chen; Feng, Xueyang; et al. (2024).** A Survey on Large Language Model based Autonomous Agents. *Frontiers of Computer Science*, 18(6), 186345. DOI: [10.1007/s11704-024-40231-1](https://doi.org/10.1007/s11704-024-40231-1). 核验：OpenAlex 书目元数据（VERIFIED-METADATA）。用途：自治智能体的规划、记忆、工具与协作综述（§2.3）。
+12. **Rebedea, Traian; Dinu, Razvan; Sreedhar, Makesh; et al. (2023).** NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails. *EMNLP 2023 System Demonstrations*. DOI: [10.18653/v1/2023.emnlp-demo.40](https://doi.org/10.18653/v1/2023.emnlp-demo.40). arXiv:[2310.10501](https://arxiv.org/abs/2310.10501). 核验：OpenAlex 与 arXiv API（VERIFIED-METADATA）。用途：可编程运行时护栏的对照（§2.3）。
+13. **Inan, Hakan; Upasani, Kartikeya; Chi, Jianfeng; et al. (2023).** Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. arXiv:[2312.06674](https://arxiv.org/abs/2312.06674). 核验：arXiv API（VERIFIED-METADATA）。用途：LLM 输入输出安全判断（§2.3）。
+14. **Hong, Sirui; Zhuge, Mingchen; Chen, Jiaqi; et al. (2023).** MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework. arXiv:[2308.00352](https://arxiv.org/abs/2308.00352). 核验：arXiv API（VERIFIED-METADATA）。用途：多智能体元编程流水线的对照（§2.3）。
+
+**未纳入正式参考文献的候选**：未核到稳定元数据的书目、只在本地简报中被提及但无法确认真实作者/年份/标识的条目均已删除；历史项目的具体机构史与模拟结论只在正文中按本地复核材料作机制说明，不冒充外部文献证据。

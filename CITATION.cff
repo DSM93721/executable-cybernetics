@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this anonymous preprint using the metadata below."
+type: article
+title: "可执行控制论：大语言模型智能体的运行时反馈、约束与异常路由"
+abstract: "An anonymous Chinese preprint on executable cybernetics for LLM-agent runtime feedback, constraints, tree-budget settlement timing, limited-bandwidth exception routing, blackboard coordination, and evidence layering."
+authors:
+  - name: "Anonymous"
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/DSM93721/executable-cybernetics"
+url: "https://github.com/DSM93721/executable-cybernetics"
+keywords:
+  - executable cybernetics
+  - LLM agents
+  - runtime feedback
+  - runtime constraints
+  - exception routing
+  - tree budgets
+  - settlement timing
+  - blackboard coordination
+  - runtime verification
+  - reproducible research
+  - 可执行控制论
+  - 大语言模型智能体
